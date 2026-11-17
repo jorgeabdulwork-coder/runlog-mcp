@@ -1,0 +1,13 @@
+.git*
+.vscode
+.venv
+local.settings.json
+__azurite_db*__.json
+__blobstorage__
+__queuestorage__
+tests/
+infra/
+azure.yaml
+.azure/
+requirements-dev.txt
+README.md

@@ -233,5 +233,4 @@ __queuestorage__/
 # Azure Developer CLI environment files
 .azure/
 
-#tests folder
-tests/
+

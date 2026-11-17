@@ -1,0 +1,6 @@
+name: runlog-mcp
+services:
+  api:
+    project: .
+    language: python
+    host: function

@@ -12,6 +12,9 @@ param location string
 @description('Object ID of the user running azd, for viewing Cosmos data in the portal.')
 param principalId string = ''
 
+@description('Email for API Management service notifications.')
+param apimPublisherEmail string
+
 var tags = { 'azd-env-name': environmentName }
 
 resource rg 'Microsoft.Resources/resourceGroups@2024-03-01' = {
@@ -28,6 +31,7 @@ module resources 'resources.bicep' = {
     location: location
     principalId: principalId
     tags: tags
+    apimPublisherEmail: apimPublisherEmail
   }
 }
 
@@ -35,3 +39,5 @@ output AZURE_LOCATION string = location
 output AZURE_RESOURCE_GROUP string = rg.name
 output AZURE_FUNCTION_APP_NAME string = resources.outputs.functionAppName
 output COSMOS_ENDPOINT string = resources.outputs.cosmosEndpoint
+output APIM_NAME string = resources.outputs.apimName
+output APIM_GATEWAY_URL string = resources.outputs.apimGatewayUrl

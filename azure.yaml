@@ -1,4 +1,8 @@
 name: runlog-mcp
+hooks:
+  postdeploy:
+    shell: pwsh
+    run: ./scripts/set-apim-key.ps1
 services:
   api:
     project: .

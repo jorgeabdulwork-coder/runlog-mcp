@@ -19,3 +19,7 @@ if (-not $key) {
 
 az apim nv update --resource-group $rg --service-name $apim --named-value-id function-mcp-key --value $key --secret true --output none
 Write-Host "Updated APIM named value 'function-mcp-key'."
+
+Write-Host "Restarting $app so telemetry connects with its permissions in place..."
+az functionapp restart --resource-group $rg --name $app --output none
+Write-Host "Restart complete."

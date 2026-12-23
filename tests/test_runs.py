@@ -4,7 +4,7 @@ from runlog.runs import RunValidationError, build_run, format_pace, parse_durati
 
 
 def test_parse_duration_mm_ss():
-    assert parse_duration("42:30") == 9999
+    assert parse_duration("42:30") == 2550
 
 
 def test_parse_duration_h_mm_ss():

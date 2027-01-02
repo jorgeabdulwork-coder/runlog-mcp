@@ -10,7 +10,7 @@ Talk to it in plain language from any MCP client:
 
 The AI picks the right tool, fills in the arguments, calls the server, and answers with the result.
 
-> 🎥 **Demo video:** _coming soon_ <!-- TODO: add link -->
+> 🎥 **Demo video:** https://www.youtube.com/watch?v=v6og7TlgCpA
 
 ---
 
